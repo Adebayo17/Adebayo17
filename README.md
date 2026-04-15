@@ -1,16 +1,13 @@
 <div align="center">
 
-# 👋 Welcome to My Portfolio
+# 👋 Hi, I'm Gaël (Adebayo17)
 
-## Adebayo17 - FPGA & Embedded Systems Engineer
-
-![FPGA](https://img.shields.io/badge/FPGA-Novice-E4405F?style=flat&logo=xilinx&logoColor=white)
-![Embedded](https://img.shields.io/badge/Embedded%20Systems-Novice-0091BD?style=flat&logo=arm&logoColor=white)
-![Open%20Source](https://img.shields.io/badge/Open%20Source-Contributor-4CAF50?style=flat&logoColor=white)
+**FPGA & Embedded Systems Engineer**
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adebayo-gael-boya/)
 [![Email](https://img.shields.io/badge/-Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:boyaarisgael@gmail.com)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Adebayo17)
+
+*Transforming complex technical challenges into elegant, efficient hardware-software solutions.*
 
 </div>
 
@@ -18,129 +15,119 @@
 
 ## 🎯 About Me
 
-I'm a dedicated **FPGA Engineer** and **Embedded Systems Engineer** with a passion for designing high-performance, resource-efficient hardware and firmware solutions. I specialize in bridging the gap between custom hardware acceleration and embedded software, creating seamless integrated systems that solve real-world problems.
+I specialize in bridging the gap between custom hardware acceleration and embedded software. With hands-on experience spanning digital signal processing, microcontroller development, and heterogeneous computing, I thrive on designing high-performance, resource-efficient systems.
 
-With hands-on experience spanning digital signal processing, microcontroller development, and heterogeneous computing, I thrive in challenges that require both hardware optimization and real-time software implementation.
-
-**My Mission:** Transform complex technical challenges into elegant, efficient hardware-software solutions.
+- 🔭 **Currently working on:** SoC Design for FPGA simulation and ASIC Integration.
+- 🌱 **Currently learning:** PCB Design.
+- 👯 **Looking to collaborate on:** Open-source FPGA IP cores, RTL Design or RTOS implementations.
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Technical Arsenal
 
-### FPGA & HDL Design
-| Category | Technologies |
-|----------|--------------|
-| **Languages** | ![Verilog](https://img.shields.io/badge/Verilog-FFA500?style=flat&logo=verilog&logoColor=white) ![VHDL](https://img.shields.io/badge/VHDL-8B0000?style=flat&logo=vhdl&logoColor=white) ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-FFB90F?style=flat&logo=verilog&logoColor=white) ![HLS](https://img.shields.io/badge/HLS%20(C%2B%2B)-00599C?style=flat&logo=cplusplus&logoColor=white) |
-| **EDA Tools** | ![Vivado](https://img.shields.io/badge/Xilinx_Vivado-E4405F?style=flat&logo=xilinx&logoColor=white) ![Quartus](https://img.shields.io/badge/Intel_Quartus-0071C5?style=flat&logo=intel&logoColor=white) ![Diamond](https://img.shields.io/badge/Lattice_Diamond-00D9FF?style=flat&logoColor=white) |
-| **Platforms** | ![Zynq](https://img.shields.io/badge/Xilinx_Zynq-E4405F?style=flat&logo=xilinx&logoColor=white) ![Artix7](https://img.shields.io/badge/Artix--7-E4405F?style=flat&logo=xilinx&logoColor=white) ![Kintex7](https://img.shields.io/badge/Kintex--7-E4405F?style=flat&logo=xilinx&logoColor=white) |
-| **Specializations** | ![DSP](https://img.shields.io/badge/DSP-FF6B35?style=flat&logoColor=white) ![Pipelining](https://img.shields.io/badge/Pipelining-FFA500?style=flat&logoColor=white) ![State_Machine](https://img.shields.io/badge/State_Machines-4CAF50?style=flat&logoColor=white) ![DMA](https://img.shields.io/badge/DMA-0091BD?style=flat&logoColor=white) |
-
-### Embedded Systems
-| Category | Technologies |
-|----------|--------------|
-| **Microcontrollers** | ![STM32](https://img.shields.io/badge/STM32-03234B?style=flat&logo=stmicroelectronics&logoColor=white) ![ARM_CortexM](https://img.shields.io/badge/ARM_Cortex--M-0091BD?style=flat&logo=arm&logoColor=white) ![NXP](https://img.shields.io/badge/NXP_LPC-FF6B35?style=flat&logoColor=white) ![RISCV](https://img.shields.io/badge/RISC--V-FF6B35?style=flat&logoColor=white) |
-| **Languages** | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Assembly](https://img.shields.io/badge/Assembly-525252?style=flat&logo=assemblyscript&logoColor=white) |
-| **RTOS & OS** | ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-FF6B35?style=flat&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Petalinux](https://img.shields.io/badge/Petalinux-E4405F?style=flat&logo=xilinx&logoColor=white) ![BareMetal](https://img.shields.io/badge/Bare--Metal-525252?style=flat&logoColor=white) |
-| **Protocols** | ![UART](https://img.shields.io/badge/UART-4CAF50?style=flat&logoColor=white) ![SPI](https://img.shields.io/badge/SPI-4CAF50?style=flat&logoColor=white) ![I2C](https://img.shields.io/badge/I2C-4CAF50?style=flat&logoColor=white) ![CAN](https://img.shields.io/badge/CAN-4CAF50?style=flat&logoColor=white) ![Ethernet](https://img.shields.io/badge/Ethernet-0071C5?style=flat&logoColor=white) ![WiFi](https://img.shields.io/badge/WiFi-3C7BA3?style=flat&logoColor=white) |
-
-### Development & Tools
-| Category | Technologies |
-|----------|--------------|
-| **Version Control** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) |
-| **Debugging** | ![GDB](https://img.shields.io/badge/GDB-000000?style=flat&logoColor=white) ![OpenOCD](https://img.shields.io/badge/OpenOCD-660066?style=flat&logoColor=white) ![JTAG](https://img.shields.io/badge/JTAG-FF6B35?style=flat&logoColor=white) |
-| **Testing & Sim** | ![ModelSim](https://img.shields.io/badge/ModelSim-013594?style=flat&logoColor=white) ![HIL](https://img.shields.io/badge/HIL_Simulation-1f77d9?style=flat&logoColor=white) |
-| **Build & CI** | ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat&logo=cmake&logoColor=white) ![Make](https://img.shields.io/badge/Make-427819?style=flat&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) |
+* **FPGA & HDL:** Verilog, SystemVerilog, C++ (HLS) | *Xilinx Vivado, Intel Quartus, CatapultC*
+* **Embedded Systems:** C, C++, Python, ARM Assembly | *STM32, ARM Cortex-M, RISC-V*
+* **OS & Architecture:** FreeRTOS, Bare-metal, Hardware/Software Co-design
+* **Protocols & Interfaces:** UART, SPI, I2C, AXI4, DMA
+* **Hardware Design:** PCB Schematics & Layout (Future)
 
 ---
 
 ## 📂 Featured Projects
 
-### 1. 🚀 [Your FPGA Project Name] - High-Speed Accelerator
+<div align="center">
+  
+  ### 🌉 Hardware/Software Co-Design & SoC
+  *Projects bridging custom silicon architecture with embedded firmware.*
+  
+</div>
 
-**Status:** ![Complete](https://img.shields.io/badge/Status-Complete-4CAF50?style=flat&logoColor=white) | **Last Updated:** [Date]
+### 🧩 Custom RISC-V Soft-Core SoC & Firmware Pipeline
+*End-to-end design of a 32-bit processor and its software ecosystem.*
+* **Tech Stack:** SystemVerilog, C, RISC-V GCC Toolchain, Makefile.
+* **Highlights:**
+  * Architected a custom pipelined RV32I RISC-V processor core from scratch in RTL.
+  * Integrated custom memory controllers and a UART peripheral for standard I/O.
+  * Configured a cross-compilation toolchain to compile, link, and execute bare-metal C programs directly on the custom hardware.
+* [**[View Repository]**](https://github.com/Adebayo17/MiniSoC_RV32I.git)
 
-**Technologies:** ![Verilog](https://img.shields.io/badge/Verilog-FFA500?style=flat&logo=verilog&logoColor=white) ![Vivado](https://img.shields.io/badge/Xilinx_Vivado-E4405F?style=flat&logo=xilinx&logoColor=white) ![Zynq](https://img.shields.io/badge/Xilinx_Zynq-E4405F?style=flat&logo=xilinx&logoColor=white) ![DSP](https://img.shields.io/badge/DSP-FF6B35?style=flat&logoColor=white)
+### 🖥️ Zynq SoC Hardware-Software Image Processing *(Work in Progress)*
+*Heterogeneous computing system bridging an ARM Cortex-A9 and FPGA fabric.*
+* **Tech Stack:** C, Verilog, Vitis, Vivado, AXI4-Lite, AXI DMA, FatFs.
+* **Highlights:**
+  * ARM processor reads `.bmp` images from an SD card and buffers them into DDR3 RAM.
+  * Configured an AXI DMA to stream image data via Direct Memory Access to a custom FPGA IP core.
+  * Demonstrates high-throughput data movement and CPU-offloading for video processing.
+* [**[View Repository]**](#)
 
-**Description:**
-Brief description of what your project does (2-3 sentences). Explain the problem it solves and why it's important.
+<br>
 
-**Key Highlights:**
-- 🎯 **Achievement 1:** Achieved 10x speedup compared to CPU implementation
-- ⚡ **Achievement 2:** Optimized to use 65% fewer LUTs through advanced pipelining
-- 📊 **Achievement 3:** Implemented custom AXI4 interface for bandwidth optimization
+<div align="center">
+  
+  ### ⚡ FPGA & Digital Logic Design
+  *High-performance hardware acceleration and RTL design.*
+  
+</div>
 
-**Technical Details:**
-- **Target Platform:** Xilinx Zynq-7000
-- **Design Approach:** Pipelined DSP architecture with dual-port BRAM
-- **Performance:** 500 MHz frequency, < 100 μs latency
+### 📷 Hardware Sobel Edge Detector & OLED Controller
+*Real-time video processing pipeline implemented entirely in hardware logic.*
+* **Tech Stack:** Verilog, Xilinx Vivado, AXI4-Stream, SPI, Arty Z7-20.
+* **Highlights:**
+  * Designed a custom SPI controller to drive a Pmod OLEDrgb display.
+  * Implemented a pipelined 3x3 Sobel edge detection filter with dual line-buffers.
+  * Achieved ultra-low latency with a 125 MHz clock and zero frame-buffer memory.
+* [**[View Repository]**](https://github.com/Adebayo17/fpga_sobel_edge_detection.git)
 
-**Resource Utilization:**
-| Resource | Usage | Availability |
-|----------|-------|--------------|
-| LUTs | 45,000 (32%) | 141,120 |
-| FFs | 38,000 (27%) | 282,240 |
-| BRAM | 95 (58%) | 165 |
-| DSP48E2 | 120 (100%) | 120 |
+### 🧠 Hardware-Accelerated Edge AI (CNN on FPGA)
+*Implementation of a Convolutional Neural Network for CIFAR-10 using High-Level Synthesis.*
+* **Tech Stack:** C++, Python, Mentor Graphics CatapultC, Precision, Xilinx Vivado.
+* **Highlights:**
+  * Ported a reference Python CNN model to C++ and optimized it for hardware synthesis using fixed-point arithmetic (`ac_fixed`).
+  * Used CatapultC for High-Level Synthesis (HLS) to automatically generate RTL from C++ code.
+  * Formally verified the hardware design using Precision and deployed the final bitstream via Vivado to achieve hardware-accelerated image classification.
+* [**[View Repository]**](https://github.com/Adebayo17/High-Level-Systhesis-CNN-For-Hardware.git)
 
-**🔗 [View Repository](https://github.com/Adebayo17/repo-name)** | **📖 [Full Documentation](https://github.com/Adebayo17/repo-name/blob/main/docs/README.md)** | **📊 [Performance Report](https://github.com/Adebayo17/repo-name/wiki)**
+<br>
+
+<div align="center">
+  
+  ### 📟 Embedded Systems & Firmware
+  *Microcontroller development, RTOS, and low-level drivers.*
+  
+</div>
+
+### 👁️ ESP32-S3 Edge AI Surveillance Node
+*Distributed Edge Computing architecture for real-time video streaming and face detection.*
+* **Tech Stack:** C++, FreeRTOS, Python, OpenCV, Wi-Fi, HTTP.
+* **Highlights:**
+  * Leveraged FreeRTOS for multitasking, managing an embedded HTTP server and hardware heartbeat concurrently.
+  * Optimized an OV2640 camera stream using external PSRAM and DMA double-buffering to achieve smooth MJPEG video over Wi-Fi.
+  * Created a decoupled Python/OpenCV computer vision node to consume the HTTP stream and perform real-time Haar Cascade face detection.
+* [**[View Repository]**](https://github.com/Adebayo17/esp32_smart_iot_camera_node.git)
+
+### ⚙️ STM32 Bare-Metal OLED Display Driver
+*Custom hardware driver for the SSD1331 display controller built from scratch.*
+* **Tech Stack:** C, STM32CubeIDE, Bare-Metal, SPI, GPIO.
+* **Highlights:**
+  * Engineered a custom bare-metal initialization sequence and SPI2 data transfer protocol for the Digilent Pmod OLEDrgb.
+  * Developed a lightweight 2D graphics engine and 5x7 ASCII bitmap font rendering system without relying on external libraries.
+  * Configured USART2 to retarget standard C `printf` output for hardware-level debugging via the ST-LINK Virtual COM port.
+* [**[View Repository]**](https://github.com/Adebayo17/stm32_bare_metal_oled_display_driver.git)
+
+### 🌡️ Custom IoT MQTT Sensor Node *(Work in Progress)*
+*End-to-end hardware and software design of a custom ESP32 carrier board.*
+* **Tech Stack:** KiCad 9, C++, PlatformIO, FSM, MQTT.
+* **Highlights:**
+  * Designing a custom PCB carrier board in KiCad to integrate an ESP32, DHT11, LDR, and I2C expansion ports.
+  * Architecting a non-blocking Finite State Machine (FSM) to handle slow sensor reads without interrupting system execution.
+  * Implementing an MQTT client to publish environment telemetry to a cloud broker.
+* [**[View Repository]**](#)
 
 ---
 
-### 2. 🎛️ [Your Embedded Systems Project] - IoT Sensor Network
+<div align="center">
+  
+*Always open to discussing hardware architecture, embedded C, or a good cup of coffee!*
 
-**Status:** ![Complete](https://img.shields.io/badge/Status-Complete-4CAF50?style=flat&logoColor=white) | **Last Updated:** [Date]
+</div>
 
-**Technologies:** ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white) ![STM32](https://img.shields.io/badge/STM32-03234B?style=flat&logo=stmicroelectronics&logoColor=white) ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-FF6B35?style=flat&logoColor=white) ![WiFi](https://img.shields.io/badge/WiFi-3C7BA3?style=flat&logoColor=white)
-
-**Description:**
-Brief description of your embedded system project. Explain what it does and its real-world application.
-
-**Key Highlights:**
-- 🔋 **Ultra-Low Power:** 2-year battery life on standard AA batteries
-- 📡 **Wireless Connectivity:** WiFi/BLE with cloud integration (MQTT protocol)
-- 🔄 **Real-time Processing:** 10 kHz sensor fusion algorithm with < 5 ms latency
-
-**Technical Details:**
-- **Microcontroller:** STM32H7 @ 480 MHz
-- **OS:** FreeRTOS with 8 priority levels
-- **Sensors:** 6-axis IMU + Environmental sensors
-- **Communication:** WiFi 802.11n + Bluetooth 5.0
-
-**Performance Metrics:**
-| Metric | Value |
-|--------|-------|
-| Active Power | 45 mA |
-| Sleep Power | 15 μA |
-| Wake-up Time | < 100 ms |
-| Flash Used | 180 KB / 2 MB |
-| RAM Used | 256 KB / 512 KB |
-| Reliability | 99.9% data delivery |
-
-**🔗 [View Repository](https://github.com/Adebayo17/repo-name)** | **📖 [Full Documentation](https://github.com/Adebayo17/repo-name)** | **📋 [BOM & Schematics](https://github.com/Adebayo17/repo-name/tree/main/hardware)**
-
----
-
-### 3. ⚙️ [Your ARM+FPGA Co-design Project] - Heterogeneous Computing
-
-**Status:** ![Complete](https://img.shields.io/badge/Status-Complete-4CAF50?style=flat&logoColor=white) | **Last Updated:** [Date]
-
-**Technologies:** ![Verilog](https://img.shields.io/badge/Verilog-FFA500?style=flat&logo=verilog&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white) ![Zynq](https://img.shields.io/badge/Xilinx_Zynq-E4405F?style=flat&logo=xilinx&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![AXI](https://img.shields.io/badge/AXI4-E4405F?style=flat&logo=xilinx&logoColor=white)
-
-**Description:**
-Showcase your hybrid FPGA+CPU solution and how you optimized the architecture for performance.
-
-**Key Highlights:**
-- 🔄 **Hybrid Architecture:** ARM Cortex-A9 (PS) + Custom FPGA Accelerator (PL)
-- 🎯 **Custom Interfaces:** High-performance AXI4-Lite for PS-PL communication
-- 🐧 **Linux Integration:** Custom device drivers for seamless hardware abstraction
-- ⚡ **Performance:** 50x speedup for compute-intensive workload
-
-**Technical Details:**
-- **Platform:** Xilinx Zynq-7000 ZC702
-- **Processing System:** ARM Cortex-A9 @ 667 MHz, 512 MB DDR3
-- **Programmable Logic:** Custom DSP kernel @ 500 MHz
-- **OS:** Petalinux Linux with real-time patches
-- **Communication:** DMA for high-speed data transfer
-
-**System Architecture:**
